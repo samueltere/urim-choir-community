@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Ethiopic", ui-sans-serif, system-ui, sans-serif;
+  --font-ethiopic: "Noto Sans Ethiopic", sans-serif;
+  
+  --color-urim-primary: #3F37C9;
+  --color-urim-secondary: #F72585;
+  --color-urim-accent: #FEE440;
+  --color-urim-bg: #4361EE;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.urim-gradient {
+  background: linear-gradient(135deg, #3F37C9 0%, #4361EE 100%);
+}
+
+.android-shadow {
+  box-shadow: 0 4px 12px rgba(63, 55, 201, 0.15);
+}
+
+.android-card {
+  @apply bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden;
+}
+
+.tab-active {
+  @apply text-urim-primary border-b-2 border-urim-primary;
+}
+
+.btn-primary {
+  @apply bg-urim-primary text-white px-4 py-3 rounded-2xl font-bold active:scale-95 transition-all shadow-lg shadow-urim-primary/20 disabled:opacity-50;
+}
+
+.btn-accent {
+  @apply bg-urim-accent text-urim-primary px-4 py-3 rounded-2xl font-bold active:scale-95 transition-all shadow-lg shadow-urim-accent/20;
+}
+
+.input-field {
+  @apply w-full px-4 py-3 rounded-2xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-urim-primary/20 focus:border-urim-primary transition-all bg-white;
+}

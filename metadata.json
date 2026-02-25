@@ -1,0 +1,8 @@
+{
+  "name": "Urim Choir Community",
+  "description": "A mobile-optimized community app for the Urim Choir in Hosanna, Ethiopia, featuring lyrics, memories, and real-time updates.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
